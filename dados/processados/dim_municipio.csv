@@ -1,0 +1,80 @@
+sk_municipio;cod_municipio;cod_ibge;nome;regiao_imediata;regiao_intermediaria;uf
+1;320010;3200102;Afonso Cláudio;Afonso Cláudio - Venda Nova do Imigrante - Santa Maria de Jetibá;Vitória;ES
+2;320020;3200201;Alegre;Alegre;Cachoeiro do Itapemirim;ES
+3;320030;3200300;Alfredo Chaves;Vitória;Vitória;ES
+4;320035;3200359;Alto Rio Novo;Colatina;Colatina;ES
+5;320040;3200409;Anchieta;Vitória;Vitória;ES
+6;320050;3200508;Apiacá;Alegre;Cachoeiro do Itapemirim;ES
+7;320060;3200607;Aracruz;Linhares;São Mateus;ES
+8;320070;3200706;Atílio Vivácqua;Cachoeiro de Itapemirim;Cachoeiro do Itapemirim;ES
+9;320080;3200805;Baixo Guandu;Colatina;Colatina;ES
+10;320090;3200904;Barra de São Francisco;Nova Venécia;Colatina;ES
+11;320100;3201001;Boa Esperança;São Mateus;São Mateus;ES
+12;320110;3201100;Bom Jesus do Norte;Alegre;Cachoeiro do Itapemirim;ES
+13;320115;3201159;Brejetuba;Afonso Cláudio - Venda Nova do Imigrante - Santa Maria de Jetibá;Vitória;ES
+14;320120;3201209;Cachoeiro de Itapemirim;Cachoeiro de Itapemirim;Cachoeiro do Itapemirim;ES
+15;320130;3201308;Cariacica;Vitória;Vitória;ES
+16;320140;3201407;Castelo;Cachoeiro de Itapemirim;Cachoeiro do Itapemirim;ES
+17;320150;3201506;Colatina;Colatina;Colatina;ES
+18;320160;3201605;Conceição da Barra;São Mateus;São Mateus;ES
+19;320170;3201704;Conceição do Castelo;Afonso Cláudio - Venda Nova do Imigrante - Santa Maria de Jetibá;Vitória;ES
+20;320180;3201803;Divino de São Lourenço;Alegre;Cachoeiro do Itapemirim;ES
+21;320190;3201902;Domingos Martins;Afonso Cláudio - Venda Nova do Imigrante - Santa Maria de Jetibá;Vitória;ES
+22;320200;3202009;Dores do Rio Preto;Alegre;Cachoeiro do Itapemirim;ES
+23;320210;3202108;Ecoporanga;Nova Venécia;Colatina;ES
+24;320220;3202207;Fundão;Vitória;Vitória;ES
+25;320225;3202256;Governador Lindenberg;Colatina;Colatina;ES
+26;320240;3202405;Guarapari;Vitória;Vitória;ES
+27;320230;3202306;Guaçuí;Alegre;Cachoeiro do Itapemirim;ES
+28;320245;3202454;Ibatiba;Alegre;Cachoeiro do Itapemirim;ES
+29;320250;3202504;Ibiraçu;Linhares;São Mateus;ES
+30;320255;3202553;Ibitirama;Alegre;Cachoeiro do Itapemirim;ES
+31;320260;3202603;Iconha;Cachoeiro de Itapemirim;Cachoeiro do Itapemirim;ES
+32;320265;3202652;Irupi;Alegre;Cachoeiro do Itapemirim;ES
+33;320270;3202702;Itaguaçu;Colatina;Colatina;ES
+34;320280;3202801;Itapemirim;Cachoeiro de Itapemirim;Cachoeiro do Itapemirim;ES
+35;320290;3202900;Itarana;Afonso Cláudio - Venda Nova do Imigrante - Santa Maria de Jetibá;Vitória;ES
+36;320300;3203007;Iúna;Alegre;Cachoeiro do Itapemirim;ES
+37;320305;3203056;Jaguaré;São Mateus;São Mateus;ES
+38;320310;3203106;Jerônimo Monteiro;Cachoeiro de Itapemirim;Cachoeiro do Itapemirim;ES
+39;320313;3203130;João Neiva;Linhares;São Mateus;ES
+40;320316;3203163;Laranja da Terra;Afonso Cláudio - Venda Nova do Imigrante - Santa Maria de Jetibá;Vitória;ES
+41;320320;3203205;Linhares;Linhares;São Mateus;ES
+42;320330;3203304;Mantenópolis;Colatina;Colatina;ES
+43;320332;3203320;Marataízes;Cachoeiro de Itapemirim;Cachoeiro do Itapemirim;ES
+44;320334;3203346;Marechal Floriano;Afonso Cláudio - Venda Nova do Imigrante - Santa Maria de Jetibá;Vitória;ES
+45;320335;3203353;Marilândia;Colatina;Colatina;ES
+46;320340;3203403;Mimoso do Sul;Cachoeiro de Itapemirim;Cachoeiro do Itapemirim;ES
+47;320350;3203502;Montanha;São Mateus;São Mateus;ES
+48;320360;3203601;Mucurici;São Mateus;São Mateus;ES
+49;320370;3203700;Muniz Freire;Alegre;Cachoeiro do Itapemirim;ES
+50;320380;3203809;Muqui;Cachoeiro de Itapemirim;Cachoeiro do Itapemirim;ES
+51;320390;3203908;Nova Venécia;Nova Venécia;Colatina;ES
+52;320400;3204005;Pancas;Colatina;Colatina;ES
+53;320405;3204054;Pedro Canário;São Mateus;São Mateus;ES
+54;320410;3204104;Pinheiros;São Mateus;São Mateus;ES
+55;320420;3204203;Piúma;Vitória;Vitória;ES
+56;320425;3204252;Ponto Belo;São Mateus;São Mateus;ES
+57;320430;3204302;Presidente Kennedy;Cachoeiro de Itapemirim;Cachoeiro do Itapemirim;ES
+58;320435;3204351;Rio Bananal;Linhares;São Mateus;ES
+59;320440;3204401;Rio Novo do Sul;Cachoeiro de Itapemirim;Cachoeiro do Itapemirim;ES
+60;320450;3204500;Santa Leopoldina;Afonso Cláudio - Venda Nova do Imigrante - Santa Maria de Jetibá;Vitória;ES
+61;320455;3204559;Santa Maria de Jetibá;Afonso Cláudio - Venda Nova do Imigrante - Santa Maria de Jetibá;Vitória;ES
+62;320460;3204609;Santa Teresa;Afonso Cláudio - Venda Nova do Imigrante - Santa Maria de Jetibá;Vitória;ES
+63;320500;3205002;Serra;Vitória;Vitória;ES
+64;320501;3205010;Sooretama;Linhares;São Mateus;ES
+65;320465;3204658;São Domingos do Norte;Colatina;Colatina;ES
+66;320470;3204708;São Gabriel da Palha;Colatina;Colatina;ES
+67;320480;3204807;São José do Calçado;Alegre;Cachoeiro do Itapemirim;ES
+68;320490;3204906;São Mateus;São Mateus;São Mateus;ES
+69;320495;3204955;São Roque do Canaã;Colatina;Colatina;ES
+70;320503;3205036;Vargem Alta;Cachoeiro de Itapemirim;Cachoeiro do Itapemirim;ES
+71;320506;3205069;Venda Nova do Imigrante;Afonso Cláudio - Venda Nova do Imigrante - Santa Maria de Jetibá;Vitória;ES
+72;320510;3205101;Viana;Vitória;Vitória;ES
+73;320515;3205150;Vila Pavão;Nova Venécia;Colatina;ES
+74;320517;3205176;Vila Valério;Colatina;Colatina;ES
+75;320520;3205200;Vila Velha;Vitória;Vitória;ES
+76;320530;3205309;Vitória;Vitória;Vitória;ES
+77;320016;3200169;Água Doce do Norte;Nova Venécia;Colatina;ES
+78;320013;3200136;Águia Branca;Colatina;Colatina;ES
+-1;320000;;Municipio ignorado - ES;Ignorado;Ignorado;ES

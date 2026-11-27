@@ -1,0 +1,33 @@
+sk_bebe;faixa_peso;faixa_semanas
+1;1500 a 2499 g;22 a 27 semanas
+2;1500 a 2499 g;28 a 31 semanas
+3;1500 a 2499 g;32 a 36 semanas
+4;1500 a 2499 g;37 a 41 semanas
+5;1500 a 2499 g;42 semanas ou mais
+6;1500 a 2499 g;Ignorado
+7;1500 a 2499 g;Menos de 22 semanas
+8;2500 a 3999 g;22 a 27 semanas
+9;2500 a 3999 g;28 a 31 semanas
+10;2500 a 3999 g;32 a 36 semanas
+11;2500 a 3999 g;37 a 41 semanas
+12;2500 a 3999 g;42 semanas ou mais
+13;2500 a 3999 g;Ignorado
+14;2500 a 3999 g;Menos de 22 semanas
+15;4000 g ou mais;22 a 27 semanas
+16;4000 g ou mais;28 a 31 semanas
+17;4000 g ou mais;32 a 36 semanas
+18;4000 g ou mais;37 a 41 semanas
+19;4000 g ou mais;42 semanas ou mais
+20;4000 g ou mais;Ignorado
+21;4000 g ou mais;Menos de 22 semanas
+22;Ignorado;37 a 41 semanas
+23;Ignorado;42 semanas ou mais
+24;Ignorado;Ignorado
+25;Ignorado;Menos de 22 semanas
+26;Menos de 1500 g;22 a 27 semanas
+27;Menos de 1500 g;28 a 31 semanas
+28;Menos de 1500 g;32 a 36 semanas
+29;Menos de 1500 g;37 a 41 semanas
+30;Menos de 1500 g;42 semanas ou mais
+31;Menos de 1500 g;Ignorado
+32;Menos de 1500 g;Menos de 22 semanas

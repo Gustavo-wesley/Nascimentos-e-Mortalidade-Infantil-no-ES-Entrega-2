@@ -1,0 +1,16 @@
+# ambiente
+.venv/
+__pycache__/
+.env
+
+# dados grandes (sao baixados de novo pelo etl/extrair.py)
+dados/brutos/*.zip
+dados/brutos/*.part
+dados/staging/
+dados/processados/fato_*.csv
+
+# logs de execucao
+etl/logs/
+
+# power bi temporario
+*.pbix.bak

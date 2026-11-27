@@ -1,0 +1,16 @@
+sk_parto;tipo_parto;faixa_consultas
+1;Cesareo;1 a 3
+2;Cesareo;4 a 6
+3;Cesareo;7 ou mais
+4;Cesareo;Ignorado
+5;Cesareo;Nenhuma
+6;Ignorado;1 a 3
+7;Ignorado;4 a 6
+8;Ignorado;7 ou mais
+9;Ignorado;Ignorado
+10;Ignorado;Nenhuma
+11;Vaginal;1 a 3
+12;Vaginal;4 a 6
+13;Vaginal;7 ou mais
+14;Vaginal;Ignorado
+15;Vaginal;Nenhuma

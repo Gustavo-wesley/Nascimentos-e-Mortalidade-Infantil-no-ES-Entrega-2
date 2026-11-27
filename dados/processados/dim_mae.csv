@@ -1,0 +1,263 @@
+sk_mae;faixa_idade;escolaridade;raca_cor
+1;10 a 14 anos;1 a 3 anos;Amarela
+2;10 a 14 anos;1 a 3 anos;Branca
+3;10 a 14 anos;1 a 3 anos;Ignorada
+4;10 a 14 anos;1 a 3 anos;Parda
+5;10 a 14 anos;1 a 3 anos;Preta
+6;10 a 14 anos;12 anos ou mais;Branca
+7;10 a 14 anos;12 anos ou mais;Parda
+8;10 a 14 anos;4 a 7 anos;Amarela
+9;10 a 14 anos;4 a 7 anos;Branca
+10;10 a 14 anos;4 a 7 anos;Ignorada
+11;10 a 14 anos;4 a 7 anos;Indigena
+12;10 a 14 anos;4 a 7 anos;Parda
+13;10 a 14 anos;4 a 7 anos;Preta
+14;10 a 14 anos;8 a 11 anos;Amarela
+15;10 a 14 anos;8 a 11 anos;Branca
+16;10 a 14 anos;8 a 11 anos;Ignorada
+17;10 a 14 anos;8 a 11 anos;Indigena
+18;10 a 14 anos;8 a 11 anos;Parda
+19;10 a 14 anos;8 a 11 anos;Preta
+20;10 a 14 anos;Ignorado;Branca
+21;10 a 14 anos;Ignorado;Ignorada
+22;10 a 14 anos;Ignorado;Parda
+23;10 a 14 anos;Ignorado;Preta
+24;10 a 14 anos;Nenhuma;Branca
+25;10 a 14 anos;Nenhuma;Parda
+26;15 a 19 anos;1 a 3 anos;Amarela
+27;15 a 19 anos;1 a 3 anos;Branca
+28;15 a 19 anos;1 a 3 anos;Ignorada
+29;15 a 19 anos;1 a 3 anos;Indigena
+30;15 a 19 anos;1 a 3 anos;Parda
+31;15 a 19 anos;1 a 3 anos;Preta
+32;15 a 19 anos;12 anos ou mais;Amarela
+33;15 a 19 anos;12 anos ou mais;Branca
+34;15 a 19 anos;12 anos ou mais;Ignorada
+35;15 a 19 anos;12 anos ou mais;Indigena
+36;15 a 19 anos;12 anos ou mais;Parda
+37;15 a 19 anos;12 anos ou mais;Preta
+38;15 a 19 anos;4 a 7 anos;Amarela
+39;15 a 19 anos;4 a 7 anos;Branca
+40;15 a 19 anos;4 a 7 anos;Ignorada
+41;15 a 19 anos;4 a 7 anos;Indigena
+42;15 a 19 anos;4 a 7 anos;Parda
+43;15 a 19 anos;4 a 7 anos;Preta
+44;15 a 19 anos;8 a 11 anos;Amarela
+45;15 a 19 anos;8 a 11 anos;Branca
+46;15 a 19 anos;8 a 11 anos;Ignorada
+47;15 a 19 anos;8 a 11 anos;Indigena
+48;15 a 19 anos;8 a 11 anos;Parda
+49;15 a 19 anos;8 a 11 anos;Preta
+50;15 a 19 anos;Ignorado;Branca
+51;15 a 19 anos;Ignorado;Ignorada
+52;15 a 19 anos;Ignorado;Indigena
+53;15 a 19 anos;Ignorado;Parda
+54;15 a 19 anos;Ignorado;Preta
+55;15 a 19 anos;Nenhuma;Branca
+56;15 a 19 anos;Nenhuma;Ignorada
+57;15 a 19 anos;Nenhuma;Parda
+58;15 a 19 anos;Nenhuma;Preta
+59;20 a 24 anos;1 a 3 anos;Amarela
+60;20 a 24 anos;1 a 3 anos;Branca
+61;20 a 24 anos;1 a 3 anos;Ignorada
+62;20 a 24 anos;1 a 3 anos;Indigena
+63;20 a 24 anos;1 a 3 anos;Parda
+64;20 a 24 anos;1 a 3 anos;Preta
+65;20 a 24 anos;12 anos ou mais;Amarela
+66;20 a 24 anos;12 anos ou mais;Branca
+67;20 a 24 anos;12 anos ou mais;Ignorada
+68;20 a 24 anos;12 anos ou mais;Indigena
+69;20 a 24 anos;12 anos ou mais;Parda
+70;20 a 24 anos;12 anos ou mais;Preta
+71;20 a 24 anos;4 a 7 anos;Amarela
+72;20 a 24 anos;4 a 7 anos;Branca
+73;20 a 24 anos;4 a 7 anos;Ignorada
+74;20 a 24 anos;4 a 7 anos;Indigena
+75;20 a 24 anos;4 a 7 anos;Parda
+76;20 a 24 anos;4 a 7 anos;Preta
+77;20 a 24 anos;8 a 11 anos;Amarela
+78;20 a 24 anos;8 a 11 anos;Branca
+79;20 a 24 anos;8 a 11 anos;Ignorada
+80;20 a 24 anos;8 a 11 anos;Indigena
+81;20 a 24 anos;8 a 11 anos;Parda
+82;20 a 24 anos;8 a 11 anos;Preta
+83;20 a 24 anos;Ignorado;Branca
+84;20 a 24 anos;Ignorado;Ignorada
+85;20 a 24 anos;Ignorado;Parda
+86;20 a 24 anos;Ignorado;Preta
+87;20 a 24 anos;Nenhuma;Branca
+88;20 a 24 anos;Nenhuma;Ignorada
+89;20 a 24 anos;Nenhuma;Parda
+90;20 a 24 anos;Nenhuma;Preta
+91;25 a 29 anos;1 a 3 anos;Amarela
+92;25 a 29 anos;1 a 3 anos;Branca
+93;25 a 29 anos;1 a 3 anos;Ignorada
+94;25 a 29 anos;1 a 3 anos;Indigena
+95;25 a 29 anos;1 a 3 anos;Parda
+96;25 a 29 anos;1 a 3 anos;Preta
+97;25 a 29 anos;12 anos ou mais;Amarela
+98;25 a 29 anos;12 anos ou mais;Branca
+99;25 a 29 anos;12 anos ou mais;Ignorada
+100;25 a 29 anos;12 anos ou mais;Indigena
+101;25 a 29 anos;12 anos ou mais;Parda
+102;25 a 29 anos;12 anos ou mais;Preta
+103;25 a 29 anos;4 a 7 anos;Amarela
+104;25 a 29 anos;4 a 7 anos;Branca
+105;25 a 29 anos;4 a 7 anos;Ignorada
+106;25 a 29 anos;4 a 7 anos;Indigena
+107;25 a 29 anos;4 a 7 anos;Parda
+108;25 a 29 anos;4 a 7 anos;Preta
+109;25 a 29 anos;8 a 11 anos;Amarela
+110;25 a 29 anos;8 a 11 anos;Branca
+111;25 a 29 anos;8 a 11 anos;Ignorada
+112;25 a 29 anos;8 a 11 anos;Indigena
+113;25 a 29 anos;8 a 11 anos;Parda
+114;25 a 29 anos;8 a 11 anos;Preta
+115;25 a 29 anos;Ignorado;Amarela
+116;25 a 29 anos;Ignorado;Branca
+117;25 a 29 anos;Ignorado;Ignorada
+118;25 a 29 anos;Ignorado;Parda
+119;25 a 29 anos;Ignorado;Preta
+120;25 a 29 anos;Nenhuma;Branca
+121;25 a 29 anos;Nenhuma;Ignorada
+122;25 a 29 anos;Nenhuma;Parda
+123;25 a 29 anos;Nenhuma;Preta
+124;30 a 34 anos;1 a 3 anos;Amarela
+125;30 a 34 anos;1 a 3 anos;Branca
+126;30 a 34 anos;1 a 3 anos;Ignorada
+127;30 a 34 anos;1 a 3 anos;Indigena
+128;30 a 34 anos;1 a 3 anos;Parda
+129;30 a 34 anos;1 a 3 anos;Preta
+130;30 a 34 anos;12 anos ou mais;Amarela
+131;30 a 34 anos;12 anos ou mais;Branca
+132;30 a 34 anos;12 anos ou mais;Ignorada
+133;30 a 34 anos;12 anos ou mais;Indigena
+134;30 a 34 anos;12 anos ou mais;Parda
+135;30 a 34 anos;12 anos ou mais;Preta
+136;30 a 34 anos;4 a 7 anos;Amarela
+137;30 a 34 anos;4 a 7 anos;Branca
+138;30 a 34 anos;4 a 7 anos;Ignorada
+139;30 a 34 anos;4 a 7 anos;Indigena
+140;30 a 34 anos;4 a 7 anos;Parda
+141;30 a 34 anos;4 a 7 anos;Preta
+142;30 a 34 anos;8 a 11 anos;Amarela
+143;30 a 34 anos;8 a 11 anos;Branca
+144;30 a 34 anos;8 a 11 anos;Ignorada
+145;30 a 34 anos;8 a 11 anos;Indigena
+146;30 a 34 anos;8 a 11 anos;Parda
+147;30 a 34 anos;8 a 11 anos;Preta
+148;30 a 34 anos;Ignorado;Branca
+149;30 a 34 anos;Ignorado;Ignorada
+150;30 a 34 anos;Ignorado;Parda
+151;30 a 34 anos;Ignorado;Preta
+152;30 a 34 anos;Nenhuma;Amarela
+153;30 a 34 anos;Nenhuma;Branca
+154;30 a 34 anos;Nenhuma;Ignorada
+155;30 a 34 anos;Nenhuma;Parda
+156;30 a 34 anos;Nenhuma;Preta
+157;35 a 39 anos;1 a 3 anos;Amarela
+158;35 a 39 anos;1 a 3 anos;Branca
+159;35 a 39 anos;1 a 3 anos;Ignorada
+160;35 a 39 anos;1 a 3 anos;Indigena
+161;35 a 39 anos;1 a 3 anos;Parda
+162;35 a 39 anos;1 a 3 anos;Preta
+163;35 a 39 anos;12 anos ou mais;Amarela
+164;35 a 39 anos;12 anos ou mais;Branca
+165;35 a 39 anos;12 anos ou mais;Ignorada
+166;35 a 39 anos;12 anos ou mais;Indigena
+167;35 a 39 anos;12 anos ou mais;Parda
+168;35 a 39 anos;12 anos ou mais;Preta
+169;35 a 39 anos;4 a 7 anos;Amarela
+170;35 a 39 anos;4 a 7 anos;Branca
+171;35 a 39 anos;4 a 7 anos;Ignorada
+172;35 a 39 anos;4 a 7 anos;Indigena
+173;35 a 39 anos;4 a 7 anos;Parda
+174;35 a 39 anos;4 a 7 anos;Preta
+175;35 a 39 anos;8 a 11 anos;Amarela
+176;35 a 39 anos;8 a 11 anos;Branca
+177;35 a 39 anos;8 a 11 anos;Ignorada
+178;35 a 39 anos;8 a 11 anos;Indigena
+179;35 a 39 anos;8 a 11 anos;Parda
+180;35 a 39 anos;8 a 11 anos;Preta
+181;35 a 39 anos;Ignorado;Amarela
+182;35 a 39 anos;Ignorado;Branca
+183;35 a 39 anos;Ignorado;Ignorada
+184;35 a 39 anos;Ignorado;Parda
+185;35 a 39 anos;Ignorado;Preta
+186;35 a 39 anos;Nenhuma;Amarela
+187;35 a 39 anos;Nenhuma;Branca
+188;35 a 39 anos;Nenhuma;Ignorada
+189;35 a 39 anos;Nenhuma;Indigena
+190;35 a 39 anos;Nenhuma;Parda
+191;35 a 39 anos;Nenhuma;Preta
+192;40 a 44 anos;1 a 3 anos;Amarela
+193;40 a 44 anos;1 a 3 anos;Branca
+194;40 a 44 anos;1 a 3 anos;Ignorada
+195;40 a 44 anos;1 a 3 anos;Indigena
+196;40 a 44 anos;1 a 3 anos;Parda
+197;40 a 44 anos;1 a 3 anos;Preta
+198;40 a 44 anos;12 anos ou mais;Amarela
+199;40 a 44 anos;12 anos ou mais;Branca
+200;40 a 44 anos;12 anos ou mais;Ignorada
+201;40 a 44 anos;12 anos ou mais;Indigena
+202;40 a 44 anos;12 anos ou mais;Parda
+203;40 a 44 anos;12 anos ou mais;Preta
+204;40 a 44 anos;4 a 7 anos;Amarela
+205;40 a 44 anos;4 a 7 anos;Branca
+206;40 a 44 anos;4 a 7 anos;Ignorada
+207;40 a 44 anos;4 a 7 anos;Indigena
+208;40 a 44 anos;4 a 7 anos;Parda
+209;40 a 44 anos;4 a 7 anos;Preta
+210;40 a 44 anos;8 a 11 anos;Amarela
+211;40 a 44 anos;8 a 11 anos;Branca
+212;40 a 44 anos;8 a 11 anos;Ignorada
+213;40 a 44 anos;8 a 11 anos;Indigena
+214;40 a 44 anos;8 a 11 anos;Parda
+215;40 a 44 anos;8 a 11 anos;Preta
+216;40 a 44 anos;Ignorado;Amarela
+217;40 a 44 anos;Ignorado;Branca
+218;40 a 44 anos;Ignorado;Ignorada
+219;40 a 44 anos;Ignorado;Parda
+220;40 a 44 anos;Ignorado;Preta
+221;40 a 44 anos;Nenhuma;Branca
+222;40 a 44 anos;Nenhuma;Ignorada
+223;40 a 44 anos;Nenhuma;Indigena
+224;40 a 44 anos;Nenhuma;Parda
+225;40 a 44 anos;Nenhuma;Preta
+226;45 a 49 anos;1 a 3 anos;Branca
+227;45 a 49 anos;1 a 3 anos;Ignorada
+228;45 a 49 anos;1 a 3 anos;Parda
+229;45 a 49 anos;1 a 3 anos;Preta
+230;45 a 49 anos;12 anos ou mais;Amarela
+231;45 a 49 anos;12 anos ou mais;Branca
+232;45 a 49 anos;12 anos ou mais;Ignorada
+233;45 a 49 anos;12 anos ou mais;Parda
+234;45 a 49 anos;12 anos ou mais;Preta
+235;45 a 49 anos;4 a 7 anos;Branca
+236;45 a 49 anos;4 a 7 anos;Ignorada
+237;45 a 49 anos;4 a 7 anos;Parda
+238;45 a 49 anos;4 a 7 anos;Preta
+239;45 a 49 anos;8 a 11 anos;Amarela
+240;45 a 49 anos;8 a 11 anos;Branca
+241;45 a 49 anos;8 a 11 anos;Ignorada
+242;45 a 49 anos;8 a 11 anos;Parda
+243;45 a 49 anos;8 a 11 anos;Preta
+244;45 a 49 anos;Ignorado;Branca
+245;45 a 49 anos;Ignorado;Ignorada
+246;45 a 49 anos;Nenhuma;Branca
+247;45 a 49 anos;Nenhuma;Parda
+248;45 a 49 anos;Nenhuma;Preta
+249;50 a 54 anos;1 a 3 anos;Parda
+250;50 a 54 anos;12 anos ou mais;Branca
+251;50 a 54 anos;12 anos ou mais;Parda
+252;50 a 54 anos;4 a 7 anos;Branca
+253;50 a 54 anos;4 a 7 anos;Parda
+254;50 a 54 anos;8 a 11 anos;Branca
+255;50 a 54 anos;8 a 11 anos;Ignorada
+256;50 a 54 anos;8 a 11 anos;Parda
+257;55 anos ou mais (verificar);1 a 3 anos;Preta
+258;55 anos ou mais (verificar);12 anos ou mais;Branca
+259;55 anos ou mais (verificar);12 anos ou mais;Parda
+260;55 anos ou mais (verificar);4 a 7 anos;Parda
+261;55 anos ou mais (verificar);8 a 11 anos;Branca
+262;55 anos ou mais (verificar);8 a 11 anos;Parda
